@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Buscar trabajos v1 • Óptica Cristal</title>
+<link rel="icon" type="image/png" href="logo.png" />
+<link rel="stylesheet" href="styles.css?v=2025-10-24" />
+</head>
+<body>
+<header class="topbar">
+<div class="brand">
+<img src="logo.png" alt="Óptica Cristal" class="logo" />
+<div>
+<h1>Buscar trabajos v1</h1>
+<p class="muted">Lista (con caché) • Elegí la columna y buscá</p>
+</div>
+</div>
+<nav class="links">
+<a id="linkHoja" href="#" target="_blank" rel="noopener">Hoja Carga de trabajos</a>
+</nav>
+</header>
+
+
+<!-- ====== PANEL DE BÚSQUEDA ====== -->
+<section class="panel">
+<div class="filters">
+<label class="stack">
+<span>Buscar por</span>
+<select id="selCampo">
+<option value="*">— Todas —</option>
+<option value="LISTO">LISTO</option>
+<option value="FECHA">FECHA</option>
+<option value="FECHA RETIRA">FECHA RETIRA</option>
+<option value="NUMERO TRABAJO">N° TRABAJO</option>
+<option value="DOCUMENTO">DOCUMENTO</option>
+<option value="APELLIDO Y NOMBRE">APELLIDO Y NOMBRE</option>
+<option value="CRISTAL">CRISTAL</option>
+<option value="PRECIO CRISTAL">PRECIO CRISTAL</option>
+<option value="N ANTEOJO">N ANTEOJO</option>
+<option value="PRECIO ARMAZON">PRECIO ARMAZON</option>
+<option value="DETALLE ARMAZON">DETALLE ARMAZON</option>
+<option value="OTRO CONCEPTO">OTRO CONCEPTO</option>
+</select>
+</label>
+
+
+<label class="stack grow">
+<span>&nbsp;</span>
+<input id="txtQ" type="text" placeholder="Escribí y Enter…" />
+</label>
+
+
+<label class="check">
+<input id="chkExacto" type="checkbox" /> Exacto
+</label>
+
+
+<button id="btnBuscar" class="btn">Buscar</button>
+<button id="btnLimpiar" class="btn ghost">Limpiar</button>
+</div>
+
+
+<div class="tablewrap">
+<table id="tbl" class="tbl">
+</html>

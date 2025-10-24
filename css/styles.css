@@ -1,0 +1,66 @@
+/* ===== Base ===== */
+:root{
+--bg:#0c1117; --panel:#0f1720; --muted:#9aa4b2; --line:#263241; --text:#e5eef9;
+--accent:#5eead4; --accent-2:#60a5fa; --danger:#fb7185; --ok:#34d399; --card:#0b1220; --white:#ffffff;
+}
+*{ box-sizing:border-box }
+html,body{ height:100% }
+body{
+margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,sans-serif;
+background:var(--bg); color:var(--text);
+}
+img{ max-width:100%; display:block }
+
+
+/* ===== Topbar ===== */
+.topbar{ display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 16px; border-bottom:1px solid var(--line); background:var(--panel); position:sticky; top:0; z-index:5 }
+.brand{ display:flex; gap:12px; align-items:center }
+.logo{ width:36px; height:36px; object-fit:contain }
+.topbar h1{ font-size:18px; margin:0 }
+.muted{ color:var(--muted); margin:2px 0 0 }
+.links a{ color:var(--accent-2); text-decoration:none }
+
+
+/* ===== Panel ===== */
+.panel{ padding:16px }
+.filters{ display:flex; gap:10px; align-items:end; flex-wrap:wrap; background:var(--panel); border:1px solid var(--line); padding:12px; border-radius:12px }
+.stack{ display:flex; flex-direction:column; gap:6px }
+.grow{ flex:1 }
+.check{ display:flex; gap:6px; align-items:center; color:var(--muted) }
+.btn{ background:var(--accent-2); color:#06223f; border:none; padding:10px 14px; border-radius:10px; cursor:pointer; font-weight:600 }
+.btn.ghost{ background:transparent; color:var(--text); border:1px solid var(--line) }
+.btn.sm{ padding:6px 10px; border-radius:8px; font-size:13px }
+
+
+input,select{ background:#0a1422; border:1px solid var(--line); color:var(--text); padding:10px 12px; border-radius:10px; outline:none }
+input::placeholder{ color:#6b7280 }
+
+
+/* ===== Tabla ===== */
+.tablewrap{ margin-top:12px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--panel) }
+.tbl{ width:100%; border-collapse:collapse; font-size:13px }
+.tbl th,.tbl td{ border-bottom:1px solid var(--line); padding:8px 10px; text-align:left }
+.tbl thead th{ position:sticky; top:57px; background:#0a1422; z-index:2 }
+.tbl tbody tr{ cursor:pointer }
+.tbl tbody tr:hover{ background:#0e1a2a }
+.meta{ display:flex; justify-content:space-between; align-items:center; gap:10px; padding:10px; border-top:1px solid var(--line); color:var(--muted) }
+.meta .right{ display:flex; align-items:center; gap:8px }
+
+
+/* ===== Overlay / Modal ===== */
+.overlay{ position:fixed; inset:0; display:none; place-items:center; background:rgba(0,0,0,.55); padding:20px }
+.overlay.show{ display:grid }
+.modal{ width:min(980px,96vw); max-height:92vh; overflow:auto; background:#fff; color:#111; border-radius:14px; box-shadow:0 15px 70px rgba(0,0,0,.45) }
+.modal-head{ display:flex; align-items:center; justify-content:space-between; gap:10px; padding:14px 16px; border-bottom:1px solid #e5e7eb }
+.modal-body{ padding:14px 16px; background:#f8fafc }
+.modal h3{ margin:0; font-size:18px }
+
+
+/* ===== Ficha tipo impresión ===== */
+.ticket{ background:#fff; color:#111827; border:1px solid #e5e7eb; border-radius:12px; padding:16px; box-shadow:0 2px 24px rgba(0,0,0,.08) }
+.ticket .t-head{ display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:10px }
+.ticket .t-title{ font-weight:700; font-size:18px }
+.ticket .t-sub{ color:#6b7280; font-size:12px }
+.ticket .t-num{ text-align:right }
+.ticket .t-n{ font-weight:800; font-size:22px; letter-spacing:.5px }
+}
